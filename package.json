@@ -1,0 +1,1 @@
+{"description":"Confirmed-momentum, fast-exit paper-trading bot for the make.fun Pump.fun Paper Sprint replay.","engines":{"node":">=22.18"},"name":"pump-paper-sprint","private":true,"type":"module","version":"1.0.0"}
